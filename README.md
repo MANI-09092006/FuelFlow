@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FuelFlow – Fuel Station Operations Management
 
 FuelFlow is a role-based fuel station operations app built with React + Vite, Java 21 + Spring Boot, Spring Security/JWT, and Supabase PostgreSQL.
@@ -118,3 +119,6 @@ Only one station shift may remain OPEN, SUBMITTED or RETURNED at a time. The nex
 ## 7. Validation
 
 Run the end-to-end cases in `docs/TEST_SHEET.md`. Run `mvn test` in `backend` and `npm run build` in `frontend` before deployment. This supplied source archive has not been deployed or independently security-audited; verify all database permissions, backups, business rules and production security controls before real station use.
+=======
+# FuelFlow
+>>>>>>> 71b15f615479723dc0bd1e645478338fd0117a40
